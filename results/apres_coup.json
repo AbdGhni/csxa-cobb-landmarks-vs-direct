@@ -1,0 +1,42 @@
+{
+ "erreurs_de_plus_de_20_degres_par_graine": {
+  "points": [
+   2,
+   4,
+   2
+  ],
+  "direct": [
+   0,
+   1,
+   1
+  ]
+ },
+ "images_ou_une_graine_depasse_20_degres": {
+  "points": 5,
+  "direct": 1
+ },
+ "images_ou_les_points_sont_plus_proches": 637,
+ "mediane_des_trois_graines": {
+  "points": {
+   "erreur_moyenne": 2.180288,
+   "erreur_maximale": 44.701,
+   "plus_de_10_degres": 7
+  },
+  "direct": {
+   "erreur_moyenne": 2.5512240000000004,
+   "erreur_maximale": 20.904,
+   "plus_de_10_degres": 10
+  },
+  "points - direct": {
+   "difference": -0.37093599999999993,
+   "ic95": [
+    -0.5357362249999998,
+    -0.192081125
+   ]
+  }
+ },
+ "erreurs_moyennes_sans_les_erreurs_de_plus_de_20_degres": {
+  "points": 2.1216497326203205,
+  "direct": 2.6300076717811876
+ }
+}

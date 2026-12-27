@@ -1,0 +1,148 @@
+{
+ "test": {
+  "images": 1000,
+  "angle_moyen": 8.965109825134277,
+  "ecart_type": 12.2340087890625
+ },
+ "modeles": {
+  "points": {
+   "erreur_absolue_moyenne": 2.2339487075805664,
+   "ic95": [
+    2.0927031219005583,
+    2.389324963092804
+   ],
+   "par_graine": [
+    2.184631586074829,
+    2.2873969078063965,
+    2.229818105697632
+   ],
+   "erreur_mediane": 1.6835556030273438,
+   "biais": 0.042246684432029724,
+   "a_5_degres_pres": 0.9286666666666666,
+   "plus_de_10_degres": 0.007333333333333333,
+   "erreur_maximale": 76.39988708496094,
+   "signe_faux": 0.055,
+   "signe_faux_si_angle_de_plus_de_5": 0.006289308176100629
+  },
+  "direct": {
+   "erreur_absolue_moyenne": 2.642484664916992,
+   "ic95": [
+    2.5102984845638274,
+    2.771417242288589
+   ],
+   "par_graine": [
+    2.6385140419006348,
+    2.6147561073303223,
+    2.6741833686828613
+   ],
+   "erreur_mediane": 2.063344955444336,
+   "biais": 0.05773099884390831,
+   "a_5_degres_pres": 0.8753333333333333,
+   "plus_de_10_degres": 0.012,
+   "erreur_maximale": 21.783161163330078,
+   "signe_faux": 0.069,
+   "signe_faux_si_angle_de_plus_de_5": 0.008535489667565139
+  },
+  "constante": {
+   "erreur_absolue_moyenne": 9.62979730606079,
+   "ic95": [
+    9.16299374103546,
+    10.093588495540619
+   ],
+   "par_graine": [
+    9.62979730606079
+   ],
+   "erreur_mediane": 7.9968976974487305,
+   "biais": 0.06197197723388672,
+   "a_5_degres_pres": 0.325,
+   "plus_de_10_degres": 0.391,
+   "erreur_maximale": 43.67286968231201,
+   "signe_faux": 0.22,
+   "signe_faux_si_angle_de_plus_de_5": 0.16307277628032346
+  }
+ },
+ "C1 points - direct": {
+  "difference": -0.4085356891155243,
+  "ic95": [
+   -0.5509421393275261,
+   -0.2587524972856045
+  ],
+  "par_graine": [
+   -0.4538826644420624,
+   -0.32735902070999146,
+   -0.4443652629852295
+  ],
+  "lecture": "non conclu : sens établi, ampleur non conclue"
+ },
+ "erreur_sur_500_images_d_entrainement": {
+  "points": [
+   1.9730777740478516,
+   1.9743497371673584,
+   1.879427194595337
+  ],
+  "direct": [
+   0.8829119801521301,
+   0.9962705969810486,
+   0.9349220991134644
+  ]
+ },
+ "erreur_des_points_px": {
+  "mediane": 1.5034034252166748,
+  "moyenne": 1.877060890197754,
+  "quatre_points_de_l_angle_mediane": 1.457368016242981,
+  "au_dela_de_10_px": 0.005666666666666667
+ },
+ "sous_groupes": {
+  "plaque C7 courte": {
+   "images": 334,
+   "points": 2.302563428878784,
+   "direct": 2.6991143226623535
+  },
+  "plaque C7 moyenne": {
+   "images": 333,
+   "points": 2.204362630844116,
+   "direct": 2.679725170135498
+  },
+  "plaque C7 longue": {
+   "images": 333,
+   "points": 2.1947145462036133,
+   "direct": 2.5484442710876465
+  },
+  "courbure lordose": {
+   "images": 337,
+   "points": 2.132305860519409,
+   "direct": 2.617061138153076
+  },
+  "courbure droite": {
+   "images": 382,
+   "points": 2.291543960571289,
+   "direct": 2.5624847412109375
+  },
+  "courbure sigmoïde 1": {
+   "images": 60,
+   "points": 1.982191801071167,
+   "direct": 2.784379005432129
+  },
+  "courbure sigmoïde 2": {
+   "images": 121,
+   "points": 2.1214020252227783,
+   "direct": 2.3977792263031006
+  },
+  "courbure cyphose": {
+   "images": 100,
+   "points": 2.6437108516693115,
+   "direct": 3.244718074798584
+  },
+  "angle au-delà de 30° en valeur absolue": {
+   "images": 57,
+   "points": 2.9029977321624756,
+   "direct": 3.659318447113037
+  }
+ },
+ "cas": {
+  "centile_5": "4507026",
+  "centile_50": "0857164",
+  "centile_95": "4748031",
+  "pire": "0888172"
+ }
+}
