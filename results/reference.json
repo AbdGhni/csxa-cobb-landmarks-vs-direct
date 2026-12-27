@@ -1,0 +1,25 @@
+{
+ "meme_image_annotee_deux_fois": {
+  "paires": 89,
+  "radiographies": 83,
+  "ecart_moyen": 2.0828544579464965,
+  "ic95": [
+   1.710471945533743,
+   2.489619568208437
+  ],
+  "ecart_median": 1.3564375710487013,
+  "plus_de_5_degres": 0.07865168539325842,
+  "ecart_maximal": 10.204215914571506,
+  "ecart_moyen_age_annees": 0.48314606741573035
+ },
+ "longueur_mediane_plaque_px": {
+  "C2": 48.1703518774775,
+  "C7": 55.34996386629356
+ },
+ "erreur_moyenne_si_chaque_point_bouge_de": {
+  "1 px": 1.7754717982783041,
+  "2 px": 3.549537150834346,
+  "3 px": 5.350059520579564,
+  "5 px": 8.983314791133242
+ }
+}
